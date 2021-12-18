@@ -1,1 +1,4 @@
-Welcome to the 3h-utils wiki!
+# API Reference
+
+- [array](array)
+- [math](math)
