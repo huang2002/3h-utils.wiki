@@ -1,5 +1,5 @@
-# API Reference
+# Documentation of `3h-utils`
 
-- [array](array)
-- [math](math)
-- [timer](timer)
+- [API Reference](./API)
+
+(UMD name: `HUtils`)
