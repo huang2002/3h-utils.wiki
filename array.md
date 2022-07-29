@@ -31,4 +31,9 @@ const pick: <T>(array: T[]) => T;
  * (Swaps two elements when `compare` returns a positive number.)
  */
 const sort: <T>(array: T[], compare: (a: T, b: T) => number) => void;
+
+/**
+ * Shuffle the array elements in place.
+ */
+const shuffle: <T>(array: T[]) => void;
 ```
