@@ -17,4 +17,9 @@ interface Merge {
  * Merge the given objects into a new one.
  */
 const merge: Merge;
+
+/**
+ * Returns `Object.prototype.toString.call(value) === '[object Object]'`.
+ */
+const isDict: (value: unknown) => value is Record<any, any>;
 ```
