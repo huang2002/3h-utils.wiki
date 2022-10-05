@@ -5,12 +5,12 @@
  * Type of {@link merge}.
  */
 interface Merge {
-    (objects: []): {};
-    <T>(objects: [T]): T;
-    <T, U>(objects: [T, U]): T & U;
-    <T, U, V>(objects: [T, U, V]): T & U & V;
-    <T, U, V, W>(objects: [T, U, V, W]): T & U & V & W;
-    (objects: any[]): any;
+    (...objects: []): {};
+    <T>(...objects: [T]): T;
+    <T, U>(...objects: [T, U]): T & U;
+    <T, U, V>(...objects: [T, U, V]): T & U & V;
+    <T, U, V, W>(...objects: [T, U, V, W]): T & U & V & W;
+    (...objects: any[]): any;
 }
 
 /**
