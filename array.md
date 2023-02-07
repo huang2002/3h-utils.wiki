@@ -36,4 +36,10 @@ const sort: <T>(array: T[], compare: (a: T, b: T) => number) => void;
  * Shuffle the array elements in place.
  */
 const shuffle: <T>(array: T[]) => void;
+
+/**
+ * Get an array containing the unique elements
+ * of the given array.
+ */
+const unique: <T>(array: T[]) => T[];
 ```
