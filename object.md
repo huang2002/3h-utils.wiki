@@ -22,4 +22,15 @@ const merge: Merge;
  * Returns `Object.prototype.toString.call(value) === '[object Object]'`.
  */
 const isDict: (value: unknown) => value is Record<any, any>;
+
+/**
+ * Clone a dict shallowly.
+ */
+const cloneShallowly: <T extends {}>(dict: T) => T;
+
+/**
+ * Clone a dict deeply.
+ * (A simple, recursive implementation.)
+ */
+const cloneDeeply: <T extends {}>(dict: T) => T;
 ```
