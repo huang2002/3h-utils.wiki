@@ -24,13 +24,13 @@ const merge: Merge;
 const isDict: (value: unknown) => value is Record<any, any>;
 
 /**
- * Clone a dict shallowly.
+ * Clone an object shallowly.
  */
-const cloneShallowly: <T extends {}>(dict: T) => T;
+const cloneShallowly: <T>(object: T) => T;
 
 /**
- * Clone a dict deeply.
+ * Clone an object deeply.
  * (A simple, recursive implementation.)
  */
-const cloneDeeply: <T extends {}>(dict: T) => T;
+const cloneDeeply: <T>(object: T) => T;
 ```
